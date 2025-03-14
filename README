@@ -1,0 +1,30 @@
+This is a practice React project. It is a food website which fetches live data from "Swiggy API" and makes use
+of tools like tailwind, redux, react-router, testing libraries.
+
+Setup for testing
+
+-Install react testing library
+-Install jest
+-Install babel dependency from jest
+-Create babel config file
+-Create parcel config file
+-Do npx jest --init
+-Install jsdom dependency from react testing library
+-Install @babel/preset-react to enable JSX for testing
+-Add @babel/preset-react to babel configuration
+-Install @testing-library/jest-dom
+
+-When we write test cases for React components which use fetch or update state variables
+    we need to wrap the render inside act like:
+        await act(async () => render(<Body/>))
+
+-Also, jsdom doesn't support fetch so we have to provide a custom fetch like:
+    global.fetch = jest.fn(() => Promise.resolve(
+                                 {
+                                 json: () => Promise.resolve(data)
+                                 })
+                                 )
+
+- To give a custom testing id to an element by data-testid="test-id" in the tag of the element.
+- Then you can fetch the element using screen.getById("test-id")
+
