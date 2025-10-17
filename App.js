@@ -5,7 +5,7 @@ import Body from "./components/Body";
 import About from "./components/About";
 import Error from "./components/Error";
 import Contact from "./components/Contact";
-import ResMenu from "./components/ResMenu";
+import ResMenu from "./components/resMenu";
 import Loading from "./components/Loading";
 import { BrowserRouter, Routes, Route, Outlet } from "react-router";
 import Cart from "./components/Cart";
